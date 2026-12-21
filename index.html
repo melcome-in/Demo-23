@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayesha &amp; Zayan · Wedding Reception</title>
+<meta name="claude:search" content="A mother-of-pearl themed digital wedding reception invitation. Guests tap a wax seal to open a pearl envelope, untie a satin bow, then scroll through a countdown, a scratch-to-reveal photo, venue, schedule, dress code, travel, stays, gift details and an RSVP form. Ivory, pearl and dusty-blue tones with script lettering.">
+<meta name="description" content="Ayesha & Zayan invite you to their Wedding Reception on 20 February 2027 at Grand Palace Auditorium, Calicut, Kerala.">
+<meta name="theme-color" content="#efe5d6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2214%22 fill=%22%23e8dcc8%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="locked">
+
+<!-- ============ OPENING: pearl envelope ============ -->
+<div id="opening" class="col-fixed" aria-label="Wedding invitation envelope">
+  <div class="env-liner"></div>
+  <div class="env-card" id="envCard">
+    <div class="card-sheen"></div>
+    <div class="ribbon ribbon-l"></div>
+    <div class="ribbon ribbon-r"></div>
+    <img class="bow" src="assets/bow.webp" alt="">
+  </div>
+  <div class="env-pocket-wrap"><div class="env-pocket"></div><svg class="edge" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline class="sh" points="0,26 50,61 100,26"/><polyline class="hl" points="0,25.8 50,60.8 100,25.8"/></svg></div>
+  <div class="env-flap-wrap" id="flap">
+    <div class="env-flap front"><svg class="edge" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline class="sh" points="0,30 50,63 100,30"/><polyline class="hl" points="0,29.8 50,62.8 100,29.8"/></svg></div>
+    <div class="env-flap back"></div>
+  </div>
+  <button class="seal-btn" id="sealBtn" aria-label="Tap the seal to open the invitation">
+    <img src="assets/sealGold.webp" alt="Gold wax seal with the monogram A and Z">
+    <span class="tap-ring"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V10m0-1.5a1.5 1.5 0 0 1 3 0V11m0-1a1.5 1.5 0 0 1 3 0v4.5c0 3.6-2.4 6.5-6 6.5-2.6 0-4-1.2-5.4-3.2L4.2 14.2a1.4 1.4 0 0 1 2.2-1.8L9 15V11" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+  </button>
+  <p class="open-hint" id="openHint">Tap the seal to open</p>
+</div>
+
+<button id="music" class="music col-fixed-btn" aria-label="Play music" aria-pressed="false">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/><path class="w1" d="M15 9.5a3.5 3.5 0 0 1 0 5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><path class="w2" d="M17.5 7.5a6.5 6.5 0 0 1 0 9" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><path class="x" d="M15.5 10l4 4m0-4l-4 4" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+</button>
+
+<main class="col" id="main">
+
+  <!-- ============ HERO: embossed lace card ============ -->
+  <section class="hero" id="hero">
+    <div class="hero-text">
+      <p class="together">Together with<br>their families</p>
+      <h1 class="names">
+        <span class="name">Ayesha</span>
+        <span class="parents">daughter of Mohammed Basheer &amp; Fathima</span>
+        <span class="amp">&amp;</span>
+        <span class="name">Zayan</span>
+        <span class="parents">son of Abdul Rahman &amp; Safiya</span>
+      </h1>
+      <p class="h-event">invite you to their Wedding Reception</p>
+      <p class="h-date">20.02.2027</p>
+      <p class="h-time">11:30 am onwards</p>
+      <p class="h-venue">Grand Palace Auditorium</p>
+      <p class="h-city">Calicut, Kerala</p>
+    </div>
+  </section>
+
+  <!-- ============ COUNTDOWN ============ -->
+  <section class="countdown band-blue" id="countdown">
+    <h2 class="serif-title light" data-reveal>Countdown</h2>
+    <div class="cartouche" data-reveal>
+      <div class="cd"><b id="cdD">00</b><span>Days</span></div>
+      <div class="cd"><b id="cdH">00</b><span>Hours</span></div>
+      <div class="cd"><b id="cdM">00</b><span>Minutes</span></div>
+      <div class="cd"><b id="cdS">00</b><span>Seconds</span></div>
+    </div>
+    <p class="script soon" data-reveal id="soon">See you soon!</p>
+    <a class="cal-link" id="calLink" target="_blank" rel="noopener" data-reveal>Add to calendar</a>
+  </section>
+
+  <!-- ============ SCRATCH TO REVEAL ============ -->
+  <section class="scratch nacre" id="reveal">
+    <div class="pearl-border"><i class="pb t"></i><i class="pb b"></i><i class="pb l"></i><i class="pb r"></i></div>
+    <div class="oval" data-reveal>
+      <img src="assets/couple.jpg" alt="Demo photograph of a bride and groom in traditional wedding attire" loading="lazy">
+      <canvas id="scratchCanvas" aria-label="Scratch to reveal the couple's photograph"></canvas>
+    </div>
+    <p class="reveal-caption" id="revealCaption">Ayesha &amp; Zayan</p>
+  </section>
+
+  <!-- ============ LOCATION ============ -->
+  <section class="location paper" id="location">
+    <h2 class="serif-title" data-reveal>Location</h2>
+    <p class="script venue-name" data-reveal>Grand Palace Auditorium</p>
+    <p class="caps" data-reveal>Calicut, Kerala, India</p>
+    <p class="body" data-reveal>Set close to the shores of the Malabar coast, Grand Palace Auditorium will be the setting for our reception, with its graceful arches, open courtyards and gardens of swaying palms.</p>
+    <p class="body" data-reveal>We recommend arriving a little early to settle in and enjoy the surroundings before the celebration begins.</p>
+    <img class="venue-art" src="assets/venue.webp" alt="Watercolour illustration of Grand Palace Auditorium" loading="lazy" data-reveal>
+    <a class="btn" data-reveal target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Grand+Palace+Auditorium+Calicut+Kerala">Get directions</a>
+  </section>
+
+  <!-- ============ THE DAY ============ -->
+  <section class="theday" id="schedule">
+    <img class="curtain l" src="assets/curtain.webp" alt="">
+    <img class="curtain r" src="assets/curtain.webp" alt="">
+    <div class="day-inner">
+      <h2 class="script day-title" data-reveal><span>The</span><span>Day</span></h2>
+      <p class="body center" data-reveal>A day to celebrate,<br>from the first salaam to the last farewell.</p>
+      <ol class="timeline" id="timeline"></ol>
+    </div>
+  </section>
+
+  <!-- ============ DRESS CODE ============ -->
+  <section class="dresscode paper" id="dresscode">
+    <div class="dc-frame" data-reveal>
+      <svg class="dc-line" viewBox="0 0 300 520" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M6,60 L30,60 Q36,60 40,52 C70,8 110,4 150,4 C190,4 230,8 260,52 Q264,60 270,60 L294,60 L294,420 Q294,428 286,430 C240,440 210,470 190,500 Q170,516 150,516 Q130,516 110,500 C90,470 60,440 14,430 Q6,428 6,420Z" fill="none" stroke="#8592a2" stroke-width="1.1" vector-effect="non-scaling-stroke"/>
+        <path d="M14,68 L34,68 Q42,68 46,60 C74,18 112,12 150,12 C188,12 226,18 254,60 Q258,68 266,68 L286,68 L286,414 Q286,420 280,422 C236,432 204,462 184,492 Q166,508 150,508 Q134,508 116,492 C96,462 64,432 20,422 Q14,420 14,414Z" fill="none" stroke="#b5bdc7" stroke-width=".8" vector-effect="non-scaling-stroke"/>
+      </svg>
+      <div class="dc-content">
+        <h2 class="serif-title">Dress<br>Code</h2>
+        <p class="script dc-script">Formal Attire</p>
+        <img class="attire" src="assets/attire.webp" alt="Illustration of a sherwani and a gown on hangers" loading="lazy">
+        <p class="body small">We'd love for our guests to embrace the occasion with elegant festive attire.<br>Dress beautifully, feel comfortable, and come ready to celebrate with us.</p>
+      </div>
+      <img class="dc-seal" src="assets/sealPearl.webp" alt="" loading="lazy">
+    </div>
+  </section>
+
+  <!-- ============ TRANSPORTATION ============ -->
+  <section class="transport nacre" id="transport">
+    <div class="paper-card" data-reveal>
+      <img class="stamps" src="assets/stamps.webp" alt="Postage stamps marked Save the Date, Calicut and A&amp;Z" loading="lazy">
+      <h2 class="script big">Transportation</h2>
+      <p class="body">We want getting to and from the celebration to be as easy as possible.</p>
+      <p class="body">Shuttle cars will depart at 11:00 AM from Mananchira Square, taking guests directly to Grand Palace Auditorium with plenty of time to settle in before the reception.</p>
+      <p class="body">At the end of the afternoon, return transportation to central Calicut will also be provided.</p>
+      <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Mananchira+Square+Kozhikode+Kerala">View pick-up point</a>
+    </div>
+  </section>
+
+  <!-- ============ WHERE TO STAY ============ -->
+  <section class="stay paper" id="stay">
+    <h2 class="script big" data-reveal>Where to Stay</h2>
+    <p class="body center" data-reveal>For those joining us from out of town, we've selected two beautiful places to stay close to Grand Palace Auditorium.</p>
+    <div id="hotels"></div>
+  </section>
+
+  <!-- ============ WEDDING GIFT ============ -->
+  <section class="gift band-blue" id="gift">
+    <div class="plaque" data-reveal>
+      <h2 class="script gift-title"><span>Wedding</span><span>Gift</span></h2>
+      <p class="serif-lead">Your presence<br>is our greatest gift.</p>
+      <p class="body small">Should you wish to bless us with a gift, you may do so in person or by bank transfer.</p>
+      <p class="body small acct">A/C 0000 1234 5678 · IFSC DEMO0001234</p>
+      <button class="btn" type="button" id="registryBtn">View registry</button>
+    </div>
+    <div class="nacre-strip"></div>
+  </section>
+
+  <!-- ============ RSVP ============ -->
+  <section class="rsvp" id="rsvp">
+    <h2 class="serif-title light" data-reveal>RSVP</h2>
+    <p class="body light center" data-reveal>Nothing would make us happier than celebrating this day surrounded by our favourite people. Please let us know whether you'll be able to join us by 31 January 2027.</p>
+    <button class="rsvp-env" id="rsvpEnv" type="button" aria-expanded="false" aria-controls="rsvpForm" data-reveal>
+      <img class="re-inside" src="assets/rsvpInside.webp" alt="">
+      <img class="re-body" src="assets/rsvpBody.webp" alt="">
+      <img class="re-flap" src="assets/rsvpFlap.webp" alt="">
+      <span class="tap">Tap to open</span>
+    </button>
+    <form id="rsvpForm" class="rsvp-form" novalidate hidden>
+      <label class="f-label" for="rName">Your name</label>
+      <input id="rName" name="name" type="text" autocomplete="name" placeholder="Your full name" required>
+      <p class="err" id="errName" role="alert"></p>
+
+      <fieldset>
+        <legend class="f-label">Will you be attending?</legend>
+        <label class="radio"><input type="radio" name="attend" id="attYes" value="yes" checked><span></span>Joyfully accepts</label>
+        <label class="radio"><input type="radio" name="attend" id="attNo" value="no"><span></span>Regretfully declines</label>
+      </fieldset>
+
+      <div id="attendingOnly">
+        <fieldset>
+          <legend class="f-label">Will you be bringing a +1?</legend>
+          <label class="radio"><input type="radio" name="plus" id="plusYes" value="yes"><span></span>Yes, with pleasure</label>
+          <label class="radio"><input type="radio" name="plus" id="plusNo" value="no" checked><span></span>Just me</label>
+        </fieldset>
+        <div id="plusNameWrap" hidden>
+          <label class="f-label" for="rPlus">Guest's name</label>
+          <input id="rPlus" type="text" placeholder="Your guest's full name">
+          <p class="err" id="errPlus" role="alert"></p>
+        </div>
+
+        <p class="f-label">Children</p>
+        <div class="stepper">
+          <button type="button" id="kidMinus" aria-label="Fewer children">−</button>
+          <output id="kidOut" aria-live="polite">No children</output>
+          <button type="button" id="kidPlus" aria-label="More children">+</button>
+        </div>
+
+        <p class="f-label">Dietary requirements</p>
+        <div id="dietList"></div>
+      </div>
+
+      <label class="f-label" for="rNote">A note for the couple</label>
+      <textarea id="rNote" rows="4" placeholder="Leave us a little message, if you'd like."></textarea>
+
+      <button class="btn light" type="submit">Send RSVP</button>
+    </form>
+    <div class="rsvp-thanks" id="rsvpThanks" hidden>
+      <p class="script">Thank you!</p>
+      <p class="body light" id="thanksMsg"></p>
+      <button type="button" class="linkish" id="rsvpEdit">Edit my response</button>
+    </div>
+  </section>
+
+  <!-- ============ CLOSING ============ -->
+  <footer class="closing paper" id="closing">
+    <img class="close-seal" src="assets/sealPearl.webp" alt="Pearl wax seal with the monogram A and Z" loading="lazy" data-reveal>
+    <p class="serif-lead" data-reveal>We can't wait to celebrate with you.</p>
+    <p class="body small" data-reveal>With love,</p>
+    <p class="script close-names" data-reveal>Ayesha <span>&amp;</span> Zayan</p>
+    <p class="body small" data-reveal>20 February 2027</p>
+    <a class="hashtag" href="https://www.instagram.com/explore/tags/ayeshaandzayan/" target="_blank" rel="noopener" data-reveal>#AyeshaAndZayan</a>
+    <p class="credit">Need an invitation website like this? DM <a href="https://www.instagram.com/melcome.in/" target="_blank" rel="noopener">@melcome.in</a></p>
+  </footer>
+</main>
+
+<!-- dialog for registry / booking -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-x" id="modalX" aria-label="Close">×</button>
+    <h3 class="serif-title sm" id="modalTitle"></h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
